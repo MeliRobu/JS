@@ -1,0 +1,23 @@
+{
+  "name": "mypage",
+  "version": "1.0.0",
+  "description": "Intalled",
+  "homepage": "https://github.com/MeliRobu/JS#readme",
+  "bugs": {
+    "url": "https://github.com/MeliRobu/JS/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MeliRobu/JS.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
